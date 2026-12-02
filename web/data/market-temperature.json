@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:25:10.547205+08:00",
+  "generated_at": "2026-12-02T22:15:53.642114+08:00",
   "schema_version": 1,
   "score": 47,
   "band": "yellow",
@@ -34,10 +34,10 @@
       "score": 65,
       "label": "情绪偏紧",
       "raw": {
-        "value": 19.49,
+        "value": 19.1,
         "date": "2026-12-02"
       },
-      "note": "VIX 19.5，恐慌情绪中性。",
+      "note": "VIX 19.1，恐慌情绪中性。",
       "source": "Yahoo Finance",
       "stale": false
     },
