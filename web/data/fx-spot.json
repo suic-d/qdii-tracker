@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-08T11:28:03.999526+08:00",
+  "generated_at": "2026-12-08T13:28:06.863224+08:00",
   "schema_version": 1,
   "source": "新浪财经外汇",
   "as_of": "2026-12-08",
   "items": {
     "fxUSDCNY": {
-      "price": 6.6748,
-      "change": 0.0086,
-      "change_pct": 0.129,
+      "price": 6.6745,
+      "change": 0.0083,
+      "change_pct": 0.1245,
       "as_of": "2026-12-08",
       "source": "新浪财经 fx_susdcny",
-      "source_updated_at": "2026-12-08T11:27:01+08:00",
+      "source_updated_at": "2026-12-08T13:27:01+08:00",
       "derived": false
     },
     "usdcnh": {
-      "price": 6.6761,
-      "change": 0.0085,
-      "change_pct": 0.13,
+      "price": 6.6758,
+      "change": 0.0082,
+      "change_pct": 0.12,
       "as_of": "2026-12-08",
       "source": "新浪财经 fx_susdcnh",
-      "source_updated_at": "2026-12-08T11:27:54+08:00",
+      "source_updated_at": "2026-12-08T13:28:00+08:00",
       "derived": false
     },
     "fxUSDJPY": {
-      "price": 160.38,
-      "change": 0.03,
-      "change_pct": 0.02,
+      "price": 160.52,
+      "change": 0.17,
+      "change_pct": 0.11,
       "as_of": "2026-12-08",
       "source": "新浪财经 fx_susdjpy",
-      "source_updated_at": "2026-12-08T11:27:51+08:00",
+      "source_updated_at": "2026-12-08T13:27:55+08:00",
       "derived": false
     },
     "fxUSDHKD": {
-      "price": 7.8342,
-      "change": -0.0003,
+      "price": 7.8338,
+      "change": -0.0007,
       "change_pct": -0.01,
       "as_of": "2026-12-08",
       "source": "新浪财经 fx_susdhkd",
-      "source_updated_at": "2026-12-08T11:27:54+08:00",
+      "source_updated_at": "2026-12-08T13:27:56+08:00",
       "derived": false
     },
     "fxCNYHKD": {
-      "price": 1.17347,
-      "change": -0.00168,
+      "price": 1.1735,
+      "change": -0.0016,
       "change_pct": -0.14,
       "as_of": "2026-12-08",
       "source": "新浪财经 fx_scnyhkd",
-      "source_updated_at": "2026-12-08T11:27:54+08:00",
+      "source_updated_at": "2026-12-08T13:27:56+08:00",
       "derived": false
     }
   }
