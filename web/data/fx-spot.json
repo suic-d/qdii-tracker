@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-08T13:28:06.863224+08:00",
+  "generated_at": "2026-12-09T08:41:06.454539+08:00",
   "schema_version": 1,
   "source": "新浪财经外汇",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "items": {
     "fxUSDCNY": {
-      "price": 6.6745,
-      "change": 0.0083,
-      "change_pct": 0.1245,
-      "as_of": "2026-12-08",
+      "price": 6.6726,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "as_of": "2026-12-09",
       "source": "新浪财经 fx_susdcny",
-      "source_updated_at": "2026-12-08T13:27:01+08:00",
+      "source_updated_at": "2026-12-09T03:00:01+08:00",
       "derived": false
     },
     "usdcnh": {
-      "price": 6.6758,
-      "change": 0.0082,
-      "change_pct": 0.12,
-      "as_of": "2026-12-08",
+      "price": 6.6753,
+      "change": 0.0006,
+      "change_pct": 0.01,
+      "as_of": "2026-12-09",
       "source": "新浪财经 fx_susdcnh",
-      "source_updated_at": "2026-12-08T13:28:00+08:00",
+      "source_updated_at": "2026-12-09T08:40:59+08:00",
       "derived": false
     },
     "fxUSDJPY": {
-      "price": 160.52,
-      "change": 0.17,
-      "change_pct": 0.11,
-      "as_of": "2026-12-08",
+      "price": 160.88,
+      "change": 0.13,
+      "change_pct": 0.08,
+      "as_of": "2026-12-09",
       "source": "新浪财经 fx_susdjpy",
-      "source_updated_at": "2026-12-08T13:27:55+08:00",
+      "source_updated_at": "2026-12-09T08:40:59+08:00",
       "derived": false
     },
     "fxUSDHKD": {
-      "price": 7.8338,
-      "change": -0.0007,
+      "price": 7.8314,
+      "change": -0.0005,
       "change_pct": -0.01,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "新浪财经 fx_susdhkd",
-      "source_updated_at": "2026-12-08T13:27:56+08:00",
+      "source_updated_at": "2026-12-09T08:40:52+08:00",
       "derived": false
     },
     "fxCNYHKD": {
-      "price": 1.1735,
-      "change": -0.0016,
-      "change_pct": -0.14,
-      "as_of": "2026-12-08",
+      "price": 1.17325,
+      "change": -9e-05,
+      "change_pct": -0.01,
+      "as_of": "2026-12-09",
       "source": "新浪财经 fx_scnyhkd",
-      "source_updated_at": "2026-12-08T13:27:56+08:00",
+      "source_updated_at": "2026-12-09T08:40:52+08:00",
       "derived": false
     }
   }
