@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:02:22.743060+08:00",
+  "generated_at": "2026-12-10T14:32:02.901617+08:00",
   "schema_version": 1,
   "score": 44,
   "band": "yellow",
@@ -12,7 +12,7 @@
     "dxy": 0.2
   },
   "coverage": {
-    "fresh": 3,
+    "fresh": 2,
     "total": 4,
     "degraded": true
   },
