@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-10T14:32:18.744154+08:00",
+  "generated_at": "2026-12-11T15:10:19.543460+08:00",
   "schema_version": 1,
   "source": "金投网 + 新浪财经",
   "au9999": {
-    "price": 807.4,
-    "change": 2.3999634,
-    "change_pct": 0.2972459,
-    "as_of": "2026-12-10",
+    "price": 811.01,
+    "change": -23.01001,
+    "change_pct": -2.8372042,
+    "as_of": "2026-12-11",
     "source": "金投网 Au9999",
-    "source_updated_at": "2026-12-10T14:32:03+08:00",
+    "source_updated_at": "2026-12-11T15:10:03+08:00",
     "derived": false
   },
   "xau": {
-    "price": 3773.57,
-    "change": -59.01,
-    "change_pct": -1.54,
-    "as_of": "2026-12-10",
+    "price": 3670.5,
+    "change": -12.2,
+    "change_pct": -0.331,
+    "as_of": "2026-12-11",
     "source": "新浪财经 hf_XAU",
-    "source_updated_at": "2026-12-10T14:32:00+08:00",
+    "source_updated_at": "2026-12-11T15:10:00+08:00",
     "derived": false
   },
-  "as_of": "2026-12-10"
+  "as_of": "2026-12-11"
 }
