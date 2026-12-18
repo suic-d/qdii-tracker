@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:47:46.687179+08:00",
+  "generated_at": "2026-12-19T04:52:43.620107+08:00",
   "schema_version": 1,
   "index": {
     "symbol": "^NDX",
@@ -416,7 +416,7 @@
     },
     {
       "year": 2026,
-      "close": 27770.78,
+      "close": 27768.6,
       "return_pct": 9.98,
       "max_drawdown_pct": -19.84,
       "max_drawdown_basis": "daily_close",
@@ -927,7 +927,7 @@
         3.23,
         -6.65,
         -4.65,
-        2.61
+        2.6
       ]
     ],
     "partial_year": 2026
