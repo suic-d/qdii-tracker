@@ -5167,9 +5167,9 @@
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
           "buy_min": 0.0,
+          "chg_1w": 5.86,
           "free_hold_days": 7,
-          "error": "'data'",
-          "chg_1w": 5.86
+          "error": "'data'"
         }
       ],
       "category": "nasdaq_passive",

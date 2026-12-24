@@ -7652,8 +7652,8 @@
           "first_buy_rate": 0.0,
           "sell_status": "开放赎回",
           "buy_min": 0.0,
-          "error": "'data'",
-          "chg_1w": 6.66
+          "chg_1w": 6.66,
+          "error": "'data'"
         }
       ],
       "category": "active",

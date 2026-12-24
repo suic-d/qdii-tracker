@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T03:54:55.363051+08:00",
+  "generated_at": "2026-12-25T05:36:10.441040+08:00",
   "schema_version": 1,
   "source": "CNN Fear & Greed",
   "score": 54.29,
   "rating": "neutral",
   "band": "neutral",
   "label": "中性",
-  "timestamp": "2026-12-24T19:34:39+00:00",
+  "timestamp": "2026-12-24T21:19:55+00:00",
   "previous": {
     "close": 48.74,
     "week": 37.4,
