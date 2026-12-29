@@ -6602,8 +6602,8 @@
           "scale_raw": "",
           "established": "2026-11-30",
           "manager": "张其思",
-          "buy_status": "限大额",
-          "daily_limit": 20000000.0,
+          "buy_status": "暂停申购",
+          "daily_limit": null,
           "buy_status_history": [
             {
               "date": "2026-12-11",
@@ -6624,6 +6624,11 @@
               "date": "2026-12-29",
               "buy_status": "限大额",
               "daily_limit": 20000000.0
+            },
+            {
+              "date": "2026-12-29",
+              "buy_status": "暂停申购",
+              "daily_limit": null
             }
           ],
           "buy_rules": [
@@ -6655,7 +6660,7 @@
           "fee": "",
           "first_buy_rate": 0.0,
           "sale_service_fee": 0.4,
-          "sell_status": "开放赎回",
+          "sell_status": "暂停赎回",
           "buy_min": 0.0,
           "chg_1w": -2.07,
           "free_hold_days": 180,
