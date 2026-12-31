@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:45:13.168057+08:00",
+  "generated_at": "2026-12-31T09:32:56.783199+08:00",
   "schema_version": 1,
   "count": 119,
   "funds": [
@@ -414,8 +414,8 @@
       "nav": 1.5786,
       "daily_change": -0.6,
       "nav_date": "2026-12-29",
-      "buy_status": "封闭期",
-      "daily_limit": null,
+      "buy_status": "限大额",
+      "daily_limit": 0.0,
       "etf_premium": null,
       "scale": 0
     },
@@ -791,8 +791,8 @@
       "nav": 3.1635,
       "daily_change": 0.09,
       "nav_date": "2026-12-29",
-      "buy_status": "限大额",
-      "daily_limit": 0.0,
+      "buy_status": "暂停申购",
+      "daily_limit": null,
       "etf_premium": null,
       "scale": 0
     },
@@ -869,7 +869,7 @@
       "nav": 1.7895,
       "daily_change": -0.79,
       "nav_date": "2026-12-29",
-      "buy_status": "封闭期",
+      "buy_status": "暂停申购",
       "daily_limit": null,
       "etf_premium": null,
       "scale": 0
@@ -1181,8 +1181,8 @@
       "nav": 1.4191,
       "daily_change": 0.42,
       "nav_date": "2026-12-29",
-      "buy_status": "封闭期",
-      "daily_limit": null,
+      "buy_status": "限大额",
+      "daily_limit": 0.0,
       "etf_premium": null,
       "scale": 0
     },
@@ -1194,8 +1194,8 @@
       "nav": 1.679,
       "daily_change": 0.3,
       "nav_date": "2026-12-29",
-      "buy_status": "限大额",
-      "daily_limit": 500000.0,
+      "buy_status": "暂停申购",
+      "daily_limit": null,
       "etf_premium": null,
       "scale": 0
     },
@@ -1246,8 +1246,8 @@
       "nav": 1.6543,
       "daily_change": -1.42,
       "nav_date": "2026-12-29",
-      "buy_status": "限大额",
-      "daily_limit": 500000.0,
+      "buy_status": "暂停申购",
+      "daily_limit": null,
       "etf_premium": null,
       "scale": 0
     },

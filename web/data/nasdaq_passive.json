@@ -5661,13 +5661,18 @@
           "scale_raw": "",
           "established": "2026-11-30",
           "manager": "杨坤",
-          "buy_status": "封闭期",
-          "daily_limit": null,
+          "buy_status": "限大额",
+          "daily_limit": 0.0,
           "buy_status_history": [
             {
               "date": "2026-12-02",
               "buy_status": "封闭期",
               "daily_limit": null
+            },
+            {
+              "date": "2026-12-31",
+              "buy_status": "限大额",
+              "daily_limit": 0.0
             }
           ],
           "buy_rules": [
@@ -5682,9 +5687,10 @@
           "fee": "",
           "first_buy_rate": 0.0,
           "sale_service_fee": 0.0,
-          "sell_status": "封闭期",
+          "sell_status": "开放赎回",
           "buy_min": 0.0,
-          "error": "'data'"
+          "error": "'data'",
+          "chg_1w": 0.68
         }
       ],
       "category": "nasdaq_passive",

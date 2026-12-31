@@ -1664,8 +1664,8 @@
           "scale_raw": "53.85亿",
           "established": "2023-09-19",
           "manager": "李湘杰",
-          "buy_status": "限大额",
-          "daily_limit": 800.0,
+          "buy_status": "暂停申购",
+          "daily_limit": null,
           "daily_purchase": 100,
           "buy_status_history": [
             {
@@ -1692,6 +1692,11 @@
               "date": "2026-12-29",
               "buy_status": "限大额",
               "daily_limit": 800.0
+            },
+            {
+              "date": "2026-12-31",
+              "buy_status": "暂停申购",
+              "daily_limit": null
             }
           ],
           "buy_rules": [
@@ -1731,7 +1736,7 @@
           "fee": "1.5",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
-          "sell_status": "开放赎回",
+          "sell_status": "暂停赎回",
           "buy_min": 1.0,
           "chg_1w": 9.58,
           "free_hold_days": 365,
@@ -1758,8 +1763,8 @@
           "scale_raw": "53.85亿",
           "established": "2023-09-19",
           "manager": "李湘杰",
-          "buy_status": "限大额",
-          "daily_limit": 800.0,
+          "buy_status": "暂停申购",
+          "daily_limit": null,
           "daily_purchase": 100,
           "buy_status_history": [
             {
@@ -1786,6 +1791,11 @@
               "date": "2026-12-29",
               "buy_status": "限大额",
               "daily_limit": 800.0
+            },
+            {
+              "date": "2026-12-31",
+              "buy_status": "暂停申购",
+              "daily_limit": null
             }
           ],
           "buy_rules": [
@@ -1825,7 +1835,7 @@
           "fee": "1.5",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
-          "sell_status": "开放赎回",
+          "sell_status": "暂停赎回",
           "buy_min": 1.0,
           "chg_1w": 9.58,
           "free_hold_days": 365,
@@ -3382,7 +3392,7 @@
           "fee": "1.5",
           "first_buy_rate": 1.5,
           "sale_service_fee": null,
-          "sell_status": "开放赎回",
+          "sell_status": "暂停赎回",
           "buy_min": 1.0,
           "chg_1w": 10.31,
           "free_hold_days": 365,
@@ -3459,7 +3469,7 @@
           "fee": "1.5",
           "first_buy_rate": 1.5,
           "sale_service_fee": null,
-          "sell_status": "开放赎回",
+          "sell_status": "暂停赎回",
           "buy_min": 1.0,
           "chg_1w": 10.31,
           "free_hold_days": 365,
@@ -7776,8 +7786,8 @@
           "scale_raw": "",
           "established": "2026-11-30",
           "manager": "郑希",
-          "buy_status": "限大额",
-          "daily_limit": 0.0,
+          "buy_status": "暂停申购",
+          "daily_limit": null,
           "buy_status_history": [
             {
               "date": "2026-12-11",
@@ -7793,6 +7803,11 @@
               "date": "2026-12-29",
               "buy_status": "限大额",
               "daily_limit": 0.0
+            },
+            {
+              "date": "2026-12-31",
+              "buy_status": "暂停申购",
+              "daily_limit": null
             }
           ],
           "buy_rules": [
@@ -7807,7 +7822,7 @@
           "fee": "",
           "first_buy_rate": 0.0,
           "sale_service_fee": 0.0,
-          "sell_status": "开放赎回",
+          "sell_status": "暂停赎回",
           "buy_min": 0.0,
           "chg_1w": -2.17,
           "error": "'data'"
@@ -8156,12 +8171,17 @@
           "scale_raw": "",
           "established": "2026-11-30",
           "manager": "马君",
-          "buy_status": "封闭期",
+          "buy_status": "暂停申购",
           "daily_limit": null,
           "buy_status_history": [
             {
               "date": "2026-12-02",
               "buy_status": "封闭期",
+              "daily_limit": null
+            },
+            {
+              "date": "2026-12-31",
+              "buy_status": "暂停申购",
               "daily_limit": null
             }
           ],
@@ -8176,9 +8196,10 @@
           "custody_fee": 0.4,
           "fee": "",
           "first_buy_rate": 0.0,
-          "sell_status": "封闭期",
+          "sell_status": "暂停赎回",
           "buy_min": 0.0,
-          "error": "'data'"
+          "error": "'data'",
+          "chg_1w": -0.12
         }
       ],
       "category": "active",
