@@ -145,7 +145,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "0.16",
+          "fee": "0.08",
           "first_buy_rate": 1.6,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -593,7 +593,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "0.15",
+          "fee": "0.08",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -1294,7 +1294,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "0.15",
+          "fee": "0.08",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -1375,7 +1375,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "0.15",
+          "fee": "nan",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -1674,8 +1674,8 @@
           "scale_raw": "53.85亿",
           "established": "2023-09-19",
           "manager": "李湘杰",
-          "buy_status": "暂停申购",
-          "daily_limit": null,
+          "buy_status": "限大额",
+          "daily_limit": 800.0,
           "daily_purchase": 100,
           "buy_status_history": [
             {
@@ -1707,6 +1707,11 @@
               "date": "2026-12-31",
               "buy_status": "暂停申购",
               "daily_limit": null
+            },
+            {
+              "date": "2027-01-02",
+              "buy_status": "限大额",
+              "daily_limit": 800.0
             }
           ],
           "buy_rules": [
@@ -1743,10 +1748,10 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "1.5",
+          "fee": "0.8",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
-          "sell_status": "暂停赎回",
+          "sell_status": "开放赎回",
           "buy_min": 1.0,
           "chg_1w": 9.58,
           "free_hold_days": 365,
@@ -1773,8 +1778,8 @@
           "scale_raw": "53.85亿",
           "established": "2023-09-19",
           "manager": "李湘杰",
-          "buy_status": "暂停申购",
-          "daily_limit": null,
+          "buy_status": "限大额",
+          "daily_limit": 800.0,
           "daily_purchase": 100,
           "buy_status_history": [
             {
@@ -1806,6 +1811,11 @@
               "date": "2026-12-31",
               "buy_status": "暂停申购",
               "daily_limit": null
+            },
+            {
+              "date": "2027-01-02",
+              "buy_status": "限大额",
+              "daily_limit": 800.0
             }
           ],
           "buy_rules": [
@@ -1842,10 +1852,10 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "1.5",
+          "fee": "0.8",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
-          "sell_status": "暂停赎回",
+          "sell_status": "开放赎回",
           "buy_min": 1.0,
           "chg_1w": 9.58,
           "free_hold_days": 365,
@@ -3031,7 +3041,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "0.16",
+          "fee": "0.08",
           "first_buy_rate": 1.6,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -3339,7 +3349,7 @@
           "custody_fee": 0.2,
           "fee": "0.15",
           "first_buy_rate": 1.5,
-          "sale_service_fee": null,
+          "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
           "buy_min": 10.0,
           "chg_1w": -1.59,
@@ -3414,10 +3424,10 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "1.5",
+          "fee": "0.5",
           "first_buy_rate": 1.5,
-          "sale_service_fee": null,
-          "sell_status": "暂停赎回",
+          "sale_service_fee": 0.0,
+          "sell_status": "开放赎回",
           "buy_min": 1.0,
           "chg_1w": 10.31,
           "free_hold_days": 365,
@@ -3491,10 +3501,10 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "1.5",
+          "fee": "0.5",
           "first_buy_rate": 1.5,
-          "sale_service_fee": null,
-          "sell_status": "暂停赎回",
+          "sale_service_fee": 0.0,
+          "sell_status": "开放赎回",
           "buy_min": 1.0,
           "chg_1w": 10.31,
           "free_hold_days": 365,
@@ -3641,7 +3651,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "0.15",
+          "fee": "0.08",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -6043,7 +6053,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "0.15",
+          "fee": "0.08",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -6277,7 +6287,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "0.15",
+          "fee": "0.08",
           "first_buy_rate": 1.5,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -6870,7 +6880,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "1.6",
+          "fee": "",
           "first_buy_rate": 1.6,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -7400,7 +7410,7 @@
           ],
           "mgmt_fee": 1.2,
           "custody_fee": 0.2,
-          "fee": "0.12",
+          "fee": "0.08",
           "first_buy_rate": 1.2,
           "sale_service_fee": 0.0,
           "sell_status": "开放赎回",
@@ -7853,8 +7863,8 @@
           "scale_raw": "",
           "established": "2026-11-30",
           "manager": "郑希",
-          "buy_status": "暂停申购",
-          "daily_limit": null,
+          "buy_status": "限大额",
+          "daily_limit": 0.0,
           "buy_status_history": [
             {
               "date": "2026-12-11",
@@ -7875,6 +7885,11 @@
               "date": "2026-12-31",
               "buy_status": "暂停申购",
               "daily_limit": null
+            },
+            {
+              "date": "2027-01-02",
+              "buy_status": "限大额",
+              "daily_limit": 0.0
             }
           ],
           "buy_rules": [
@@ -7889,7 +7904,7 @@
           "fee": "",
           "first_buy_rate": 0.0,
           "sale_service_fee": 0.0,
-          "sell_status": "暂停赎回",
+          "sell_status": "开放赎回",
           "buy_min": 0.0,
           "chg_1w": -2.17,
           "error": "'data'"
@@ -8242,7 +8257,7 @@
           "scale_raw": "",
           "established": "2026-11-30",
           "manager": "马君",
-          "buy_status": "暂停申购",
+          "buy_status": "开放申购",
           "daily_limit": null,
           "buy_status_history": [
             {
@@ -8253,6 +8268,11 @@
             {
               "date": "2026-12-31",
               "buy_status": "暂停申购",
+              "daily_limit": null
+            },
+            {
+              "date": "2027-01-02",
+              "buy_status": "开放申购",
               "daily_limit": null
             }
           ],
@@ -8267,7 +8287,7 @@
           "custody_fee": 0.4,
           "fee": "",
           "first_buy_rate": 0.0,
-          "sell_status": "暂停赎回",
+          "sell_status": "开放赎回",
           "buy_min": 0.0,
           "chg_1w": -0.12,
           "error": "'data'"
