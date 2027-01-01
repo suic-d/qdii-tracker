@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T06:33:01.824189+08:00",
+  "generated_at": "2027-01-02T07:40:11.148221+08:00",
   "schema_version": 1,
-  "count": 119,
+  "count": 127,
   "funds": [
     {
       "code": "050025",
@@ -108,6 +108,32 @@
       "scale": 0
     },
     {
+      "code": "031837",
+      "name": "博时标普500ETF联接T",
+      "category": "sp500",
+      "company": "博时",
+      "nav": 5.3056,
+      "daily_change": -0.81,
+      "nav_date": "2026-12-30",
+      "buy_status": "暂停申购",
+      "daily_limit": null,
+      "etf_premium": null,
+      "scale": 0
+    },
+    {
+      "code": "033396",
+      "name": "大成标普500等权重指数T",
+      "category": "sp500",
+      "company": "大成",
+      "nav": null,
+      "daily_change": null,
+      "nav_date": null,
+      "buy_status": "",
+      "daily_limit": 0.0,
+      "etf_premium": null,
+      "scale": 0
+    },
+    {
       "code": "270042",
       "name": "广发纳斯达克100ETF联接",
       "category": "nasdaq_passive",
@@ -136,6 +162,19 @@
     {
       "code": "040046",
       "name": "华安纳斯达克100ETF联接",
+      "category": "nasdaq_passive",
+      "company": "华安",
+      "nav": 7.5645,
+      "daily_change": -0.71,
+      "nav_date": "2026-12-30",
+      "buy_status": "暂停申购",
+      "daily_limit": null,
+      "etf_premium": null,
+      "scale": 63.39
+    },
+    {
+      "code": "030911",
+      "name": "华安纳斯达克100ETF联接T",
       "category": "nasdaq_passive",
       "company": "华安",
       "nav": 7.5645,
@@ -368,19 +407,6 @@
       "scale": 0
     },
     {
-      "code": "030911",
-      "name": "华安纳斯达克100ETF联接T",
-      "category": "nasdaq_passive",
-      "company": "华安",
-      "nav": 7.5645,
-      "daily_change": -0.71,
-      "nav_date": "2026-12-30",
-      "buy_status": "暂停申购",
-      "daily_limit": null,
-      "etf_premium": null,
-      "scale": 0
-    },
-    {
       "code": "030959",
       "name": "广发纳斯达克100ETF联接T",
       "category": "nasdaq_passive",
@@ -455,6 +481,19 @@
       "nav_date": "2026-12-30",
       "buy_status": "限大额",
       "daily_limit": 5.0,
+      "etf_premium": null,
+      "scale": 0
+    },
+    {
+      "code": "033391",
+      "name": "大成纳斯达克100ETF联接T",
+      "category": "nasdaq_passive",
+      "company": "大成",
+      "nav": null,
+      "daily_change": null,
+      "nav_date": null,
+      "buy_status": "",
+      "daily_limit": 0.0,
       "etf_premium": null,
       "scale": 0
     },
@@ -888,6 +927,32 @@
       "scale": 0
     },
     {
+      "code": "032456",
+      "name": "国富全球科技互联混合T",
+      "category": "active",
+      "company": "国海富兰克林",
+      "nav": 5.5551,
+      "daily_change": -0.84,
+      "nav_date": "2026-12-30",
+      "buy_status": "限大额",
+      "daily_limit": 0.0,
+      "etf_premium": null,
+      "scale": 0
+    },
+    {
+      "code": "032895",
+      "name": "嘉实美国成长股票-T",
+      "category": "active",
+      "company": "嘉实",
+      "nav": null,
+      "daily_change": null,
+      "nav_date": null,
+      "buy_status": "",
+      "daily_limit": 0.0,
+      "etf_premium": null,
+      "scale": 0
+    },
+    {
       "code": "020712",
       "name": "华安三菱日联日经225ETF联接",
       "category": "global_index",
@@ -1058,7 +1123,7 @@
     },
     {
       "code": "000988",
-      "name": "嘉实全球互联网股票",
+      "name": "嘉实全球互联网-",
       "category": "global_other",
       "company": "嘉实",
       "nav": 2.001,
@@ -1273,6 +1338,45 @@
       "daily_change": -0.59,
       "nav_date": "2026-12-30",
       "buy_status": "限大额",
+      "daily_limit": 0.0,
+      "etf_premium": null,
+      "scale": 0
+    },
+    {
+      "code": "032718",
+      "name": "广发全球科技三个月定开混合T",
+      "category": "global_other",
+      "company": "广发",
+      "nav": null,
+      "daily_change": null,
+      "nav_date": null,
+      "buy_status": "",
+      "daily_limit": 0.0,
+      "etf_premium": null,
+      "scale": 0
+    },
+    {
+      "code": "032767",
+      "name": "易方达全球配置混合T",
+      "category": "global_other",
+      "company": "易方达",
+      "nav": null,
+      "daily_change": null,
+      "nav_date": null,
+      "buy_status": "",
+      "daily_limit": 0.0,
+      "etf_premium": null,
+      "scale": 0
+    },
+    {
+      "code": "032897",
+      "name": "嘉实全球互联网-T",
+      "category": "global_other",
+      "company": "嘉实",
+      "nav": null,
+      "daily_change": null,
+      "nav_date": null,
+      "buy_status": "",
       "daily_limit": 0.0,
       "etf_premium": null,
       "scale": 0

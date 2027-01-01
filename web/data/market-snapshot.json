@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:33:01.824189+08:00",
+  "generated_at": "2027-01-02T07:40:11.148221+08:00",
   "schema_version": 1,
   "source": "local data files (offline close snapshot)",
   "market_indices": {
@@ -42,11 +42,11 @@
         "derived": false
       },
       "251.SOX": {
-        "price": 9362.94,
-        "change": -128.41,
-        "change_pct": -1.352916,
+        "price": 9339.92,
+        "change": -151.43,
+        "change_pct": -1.595453,
         "as_of": "2026-12-31",
-        "source_updated_at": "2027-01-01T04:56:32.615269+08:00",
+        "source_updated_at": "2027-01-02T07:40:25.982971+08:00",
         "source": "index-kline/251.SOX.json",
         "derived": false
       },
@@ -227,7 +227,7 @@
         "change": 0.0,
         "change_pct": 0.0,
         "as_of": "2027-01-02",
-        "source_updated_at": "2027-01-02T06:43:40+08:00",
+        "source_updated_at": "2027-01-02T06:59:54+08:00",
         "source": "新浪财经 fx_scnyhkd",
         "derived": false
       },
@@ -236,7 +236,7 @@
         "change": 0.0006,
         "change_pct": 0.01,
         "as_of": "2027-01-02",
-        "source_updated_at": "2027-01-02T06:43:40+08:00",
+        "source_updated_at": "2027-01-02T06:59:54+08:00",
         "source": "新浪财经 fx_susdhkd",
         "derived": false
       },
@@ -350,7 +350,7 @@
     }
   },
   "brand_gold": {
-    "generated_at": "2027-01-02T06:44:14.518336+08:00",
+    "generated_at": "2027-01-02T07:49:48.237562+08:00",
     "as_of": "2027-01-02",
     "source": "证券之星",
     "brands": [
@@ -468,7 +468,7 @@
     "as_of": "2026-12-31"
   },
   "temperature": {
-    "generated_at": "2027-01-02T06:44:00.063705+08:00",
+    "generated_at": "2027-01-02T07:49:32.569741+08:00",
     "schema_version": 1,
     "score": 46,
     "band": "yellow",
@@ -541,10 +541,10 @@
       "10 年期美债收益率 5.06%，压制高估值资产。"
     ],
     "disclaimer": "本评分仅为基于公开数据的量化情绪参考，不构成投资建议。权重与阈值可调，历史表现不代表未来。",
-    "as_of": "2027-01-02T06:44:00.063705+08:00"
+    "as_of": "2027-01-02T07:49:32.569741+08:00"
   },
   "etf_premium": {
-    "generated_at": "2027-01-02T06:33:01.824189+08:00",
+    "generated_at": "2027-01-02T07:40:11.148221+08:00",
     "as_of": "2026-12-31",
     "count": 21,
     "items": {
@@ -824,9 +824,9 @@
     }
   },
   "offshore_live_nav": {
-    "generated_at": "2027-01-02T06:33:01.824189+08:00",
+    "generated_at": "2027-01-02T07:40:11.148221+08:00",
     "as_of": "2026-12-31",
-    "count": 98,
+    "count": 106,
     "items": {
       "050025": {
         "code": "050025",
@@ -908,6 +908,26 @@
         "as_of": "2026-12-30",
         "source": "sp500.json"
       },
+      "031837": {
+        "code": "031837",
+        "name": "博时标普500ETF联接T",
+        "category": "sp500",
+        "nav": 5.3056,
+        "daily_change": -0.81,
+        "nav_date": "2026-12-30",
+        "as_of": "2026-12-30",
+        "source": "sp500.json"
+      },
+      "033396": {
+        "code": "033396",
+        "name": "大成标普500等权重指数T",
+        "category": "sp500",
+        "nav": null,
+        "daily_change": null,
+        "nav_date": null,
+        "as_of": null,
+        "source": "sp500.json"
+      },
       "270042": {
         "code": "270042",
         "name": "广发纳斯达克100ETF联接",
@@ -931,6 +951,16 @@
       "040046": {
         "code": "040046",
         "name": "华安纳斯达克100ETF联接",
+        "category": "nasdaq_passive",
+        "nav": 7.5645,
+        "daily_change": -0.71,
+        "nav_date": "2026-12-30",
+        "as_of": "2026-12-30",
+        "source": "nasdaq_passive.json"
+      },
+      "030911": {
+        "code": "030911",
+        "name": "华安纳斯达克100ETF联接T",
         "category": "nasdaq_passive",
         "nav": 7.5645,
         "daily_change": -0.71,
@@ -1108,16 +1138,6 @@
         "as_of": "2026-12-30",
         "source": "nasdaq_passive.json"
       },
-      "030911": {
-        "code": "030911",
-        "name": "华安纳斯达克100ETF联接T",
-        "category": "nasdaq_passive",
-        "nav": 7.5645,
-        "daily_change": -0.71,
-        "nav_date": "2026-12-30",
-        "as_of": "2026-12-30",
-        "source": "nasdaq_passive.json"
-      },
       "030959": {
         "code": "030959",
         "name": "广发纳斯达克100ETF联接T",
@@ -1176,6 +1196,16 @@
         "daily_change": -0.4,
         "nav_date": "2026-12-30",
         "as_of": "2026-12-30",
+        "source": "nasdaq_passive.json"
+      },
+      "033391": {
+        "code": "033391",
+        "name": "大成纳斯达克100ETF联接T",
+        "category": "nasdaq_passive",
+        "nav": null,
+        "daily_change": null,
+        "nav_date": null,
+        "as_of": null,
         "source": "nasdaq_passive.json"
       },
       "270023": {
@@ -1508,6 +1538,26 @@
         "as_of": "2026-12-30",
         "source": "active.json"
       },
+      "032456": {
+        "code": "032456",
+        "name": "国富全球科技互联混合T",
+        "category": "active",
+        "nav": 5.5551,
+        "daily_change": -0.84,
+        "nav_date": "2026-12-30",
+        "as_of": "2026-12-30",
+        "source": "active.json"
+      },
+      "032895": {
+        "code": "032895",
+        "name": "嘉实美国成长股票-T",
+        "category": "active",
+        "nav": null,
+        "daily_change": null,
+        "nav_date": null,
+        "as_of": null,
+        "source": "active.json"
+      },
       "020712": {
         "code": "020712",
         "name": "华安三菱日联日经225ETF联接",
@@ -1640,7 +1690,7 @@
       },
       "000988": {
         "code": "000988",
-        "name": "嘉实全球互联网股票",
+        "name": "嘉实全球互联网-",
         "category": "global_other",
         "nav": 2.001,
         "daily_change": 0.0,
@@ -1806,6 +1856,36 @@
         "daily_change": -0.59,
         "nav_date": "2026-12-30",
         "as_of": "2026-12-30",
+        "source": "global_other.json"
+      },
+      "032718": {
+        "code": "032718",
+        "name": "广发全球科技三个月定开混合T",
+        "category": "global_other",
+        "nav": null,
+        "daily_change": null,
+        "nav_date": null,
+        "as_of": null,
+        "source": "global_other.json"
+      },
+      "032767": {
+        "code": "032767",
+        "name": "易方达全球配置混合T",
+        "category": "global_other",
+        "nav": null,
+        "daily_change": null,
+        "nav_date": null,
+        "as_of": null,
+        "source": "global_other.json"
+      },
+      "032897": {
+        "code": "032897",
+        "name": "嘉实全球互联网-T",
+        "category": "global_other",
+        "nav": null,
+        "daily_change": null,
+        "nav_date": null,
+        "as_of": null,
         "source": "global_other.json"
       }
     }
